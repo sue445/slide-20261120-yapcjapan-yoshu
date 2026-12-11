@@ -93,6 +93,10 @@ $ git tag | wc -l
 <iframe class="playground" src="https://rubicure-playground-lczknh2o4a-an.a.run.app/play?readonly=false&editor_height=8em&font_size=24&input=Cure.answer.human_name%0ACure.answer.precure_name%0ACure.answer.birthday%0A" />
 
 ---
+## 小林の本名(たんプリ42話ネタバレ)
+<iframe class="playground" src="https://rubicure-playground-lczknh2o4a-an.a.run.app/play?readonly=false&editor_height=8em&font_size=24&input=Cure.mystique.human_name%0D%0ACure.mystique.real_name" />
+
+---
 ## そのナゾ！キュアット解決！
 <iframe class="playground" src="https://rubicure-playground-lczknh2o4a-an.a.run.app/play?readonly=false&editor_height=8em&font_size=24&input=Cure.answer.name%0ACure.answer.transform!%0ACure.answer.name%0ACure.answer.attack!%0A" />
 
