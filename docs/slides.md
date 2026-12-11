@@ -72,7 +72,7 @@ $ git tag | wc -l
 ---
 ## Q. ruby.wasmでいいのでは？
 * A. ruby.wasmだと3rd party製のgemを使えないためサーバサイドで動かす方式をとった
-* サーバサイドで任意コードを動かせるのは危ないので一応Distrolessにしてる
+* サーバサイドで任意コードを動かせるのは危ないので一応Distroless(シェルが入っていないDockerイメージ)にしてる
 
 ---
 # ここから先は時間の許す限りrubicureのexampleを動かすパート
